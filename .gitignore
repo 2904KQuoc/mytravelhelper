@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+# Hugging Face model cache must not be committed or submitted
+.cache/
+hf_cache/
+models/
