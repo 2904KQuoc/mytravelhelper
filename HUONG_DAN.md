@@ -144,7 +144,11 @@ Mở `MyTravelHelper.ipynb` bằng VS Code/Jupyter, chọn kernel `.venv`, **Run
 
 Lỗi đã gặp: `AppTest.from_file("app.py")` trong notebook báo không tìm thấy file → phải dùng đường dẫn tuyệt đối `Path("app.py").resolve()`.
 
-### Bước 8 — Deploy lên Streamlit Community Cloud (bạn tự làm, cần tài khoản GitHub)
+### Bước 8 — Deploy lên Streamlit Community Cloud
+
+Đã deploy: **https://my-travel-assistant-kq.streamlit.app** (repo https://github.com/2904KQuoc/mytravelhelper).
+Lưu ý: subdomain **không được chứa từ "help"**; ô *Main file path* có gợi ý tự động, gõ xong kiểm tra lại đúng `app.py`.
+
 1. Tạo repo **public** trên GitHub, ví dụ `mytravelhelper`.
 2. Trong thư mục project:
    ```powershell
